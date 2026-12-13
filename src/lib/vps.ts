@@ -284,7 +284,7 @@ export function persenKuota(kuota: string): number | null {
   return cocok ? Math.round(Number(cocok[1]) / 10) : null;
 }
 
-export const PAKET_TIRUAN = '6d9079e2bbb8b41e418fe813f5ba0a7b47107650a2e5bbeabc3e928066249186';
+export const PAKET_TIRUAN = '8cfb97426bf957d5e22cae2255e811884adf80cda2a05379cc5e52d1d6953747';
 
 function cekTiruan(sandi: string): string {
   let h = 5381;

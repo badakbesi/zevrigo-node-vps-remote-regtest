@@ -19,10 +19,10 @@ pub const RILIS: &str =
     "https://github.com/badakbesi/zevrigo-node-regtest/releases/download/zevrigo-regtest-vps";
 /// Nama berkas paket VPS di rilis.
 pub const PAKET: &str = "zevrigo-regtest-vps-linux-x86_64.tar.gz";
-/// SHA-256 paket VPS yang dikenal aplikasi ini (tertanam di aplikasi, pencipta 25 November 2026): rilis `zevrigo-regtest-vps`
-/// zevrigo-regtest e48926b dan repo inti 661781a (seed regtest baru sesudah jaringan demo dimulai ulang 28 November 2026, Q215a).
-/// Paket VPS baru berarti APK baru (versi tampil tetap 0.1.0, versionCode naik; pencipta 28 November 2026).
-pub const PAKET_SHA256: &str = "6d9079e2bbb8b41e418fe813f5ba0a7b47107650a2e5bbeabc3e928066249186";
+/// SHA-256 paket VPS yang dikenal aplikasi ini (tertanam di aplikasi): rilis `zevrigo-regtest-vps` dari zevrigo-node-regtest
+/// 8c7129d dan repo inti 16060e0 (seed regtest baru sesudah jaringan demo dimulai ulang 13 Desember 2026, Q302).
+/// Paket VPS baru berarti APK baru (pencipta 28 November 2026).
+pub const PAKET_SHA256: &str = "8cfb97426bf957d5e22cae2255e811884adf80cda2a05379cc5e52d1d6953747";
 /// Komentar kunci publik aplikasi di authorized_keys.
 const KOMENTAR_KUNCI: &str = "zevrigo-node-android";
 /// Skrip pemeriksaan VPS (tanpa sudo, tanpa mengubah apa pun).
